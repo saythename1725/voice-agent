@@ -1,0 +1,7 @@
+openai-whisper
+sounddevice
+scipy
+numpy
+pyttsx3
+requests
+#pip install silero-vad soundfile torch
